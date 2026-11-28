@@ -1,0 +1,55 @@
+export const IMAGES = {
+  heroDiningRoom: {
+    id: 'dining-room-hero',
+    src: '/images/dining-room-hero.jpg',
+    width: 1376,
+    height: 768,
+    alt: 'Warm first-floor dining room at The Spice Kitchen By TSK with dark wood tables and copper pendant lamps',
+    caption: 'The first-floor dining room at PNR Empire',
+    objectPosition: 'center center',
+  },
+  biryani: {
+    id: 'special-chicken-boneless-biryani',
+    src: '/images/special-chicken-boneless-biryani.jpg',
+    width: 1200,
+    height: 896,
+    alt: 'Special Chicken Boneless Biryani served in a hammered copper handi with raita and accompaniments',
+    caption: 'Special Chicken Boneless Biryani',
+    objectPosition: 'center center',
+  },
+  muttonGheeRoast: {
+    id: 'mutton-ghee-roast',
+    src: '/images/mutton-ghee-roast.jpg',
+    width: 1200,
+    height: 896,
+    alt: 'Mutton Ghee Roast garnished with curry leaves in a dark matte stoneware bowl',
+    caption: 'Mutton Ghee Roast',
+    objectPosition: 'center center',
+  },
+  kajuKodiVepudu: {
+    id: 'tsk-kaju-kodi-vepudu',
+    src: '/images/tsk-kaju-kodi-vepudu.jpg',
+    width: 1200,
+    height: 896,
+    alt: 'TSK Kaju Kodi Vepudu pan-roasted chicken with whole cashews and curry leaves on a stoneware plate',
+    caption: 'TSK Kaju Kodi Vepudu',
+    objectPosition: 'center center',
+  },
+  apricotTruffle: {
+    id: 'apricot-truffle',
+    src: '/images/apricot-truffle.jpg',
+    width: 1200,
+    height: 896,
+    alt: 'Apricot Truffle layered with golden apricots, cream, and pistachios in a stemmed glass bowl',
+    caption: 'Apricot Truffle',
+    objectPosition: 'center center',
+  },
+};
+
+export const GALLERY_IMAGES = [
+  IMAGES.heroDiningRoom,
+  IMAGES.biryani,
+  IMAGES.kajuKodiVepudu,
+  IMAGES.muttonGheeRoast,
+  IMAGES.apricotTruffle,
+];
